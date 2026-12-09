@@ -64,7 +64,7 @@ bun install
 bun dev
 ```
 
-`✓ Ready` 가 보이면 브라우저에서 [http://localhost:3000](http://localhost:3000) 을 엽니다. "내 할 일" 제목의 할 일 앱이 보이면 성공입니다. 코드를 고치면 화면이 바로 바뀝니다.
+`✓ Ready` 가 보이면 브라우저에서 [http://localhost:3000](http://localhost:3000) 을 엽니다. "TO DO" 제목의 할 일 앱이 보이면 성공입니다. 코드를 고치면 화면이 바로 바뀝니다.
 
 - 서버를 끌 때는 터미널에서 `Ctrl + C` 를 누릅니다.
 - 3000번 포트를 다른 프로그램이 쓰고 있으면 `Port 3000 is in use ... using available port 3001 instead.` 처럼 다른 포트로 자동으로 뜹니다. 터미널의 `- Local:` 줄에 나온 주소로 접속하세요.
