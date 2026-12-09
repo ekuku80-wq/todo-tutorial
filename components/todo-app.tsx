@@ -68,13 +68,22 @@ export function TodoApp() {
         onChange={(e) => setDraft(e.target.value)}
         onKeyDown={handleKeyDown}
         placeholder="할 일을 입력하고 Enter"
+        className="h-11 rounded-md bg-card px-4"
         aria-label="새 할 일"
         autoFocus
       />
       <Tabs value={filter} onValueChange={(v) => setFilter(v as Filter)}>
-        <TabsList aria-label="필터">
+        <TabsList
+          variant="line"
+          aria-label="필터"
+          className="w-full justify-start border-b pb-1"
+        >
           {FILTERS.map(({ value, label }) => (
-            <TabsTrigger key={value} value={value}>
+            <TabsTrigger
+              key={value}
+              value={value}
+              className="flex-none px-3 data-[state=active]:text-primary after:bg-primary"
+            >
               {label}
             </TabsTrigger>
           ))}
@@ -87,7 +96,7 @@ export function TodoApp() {
             : "해당하는 할 일이 없습니다"}
         </p>
       ) : (
-        <ul className="flex flex-col gap-1">
+        <ul className="flex flex-col divide-y">
           {visibleTodos.map((todo) => (
             <TodoItem
               key={todo.id}
@@ -157,7 +166,7 @@ function TodoItem({
   }
 
   return (
-    <li className="group flex min-h-11 items-center gap-3 rounded-lg px-2 hover:bg-muted/50">
+    <li className="group flex min-h-12 items-center gap-3 px-1 hover:bg-muted/50">
       <Checkbox
         checked={todo.completed}
         onCheckedChange={onToggle}
