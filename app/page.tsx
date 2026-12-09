@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 import { TodoApp } from "@/components/todo-app"
 
 export default function Page() {
@@ -15,6 +17,12 @@ export default function Page() {
             <span className="text-xs font-semibold tracking-[0.2em] text-muted-foreground">
               MY TASKS
             </span>
+            <Link
+              href="/guide"
+              className="ml-auto text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
+            >
+              사용법
+            </Link>
           </div>
           <h1 className="text-4xl font-bold tracking-tight">TO DO</h1>
           <span aria-hidden className="h-1 w-10 bg-primary" />
